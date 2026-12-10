@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2e8d5">
+  <meta name="description" content="Build, save and share your own formulas, notes and calculator key guides.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="FormuLater: formulas, notes and calculator key guides">
+  <meta property="og:description" content="Build, save and share your own formulas, notes and calculator key guides.">
+  <title>FormuLater: formulas, notes and calculator key guides</title>
+  <link rel="icon" type="image/png" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="FormuLater home">
+      <img class="brand-icon" src="assets/icon-192.png" alt="" width="40" height="40">
+      <span class="brand-name">FormuLater</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primaryNav">
+      <span></span><span></span>
+    </button>
+
+    <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#tour">Inside the app</a>
+      <a class="nav-support" href="https://ko-fi.com/cyg1903" target="_blank" rel="noopener">Support the developer</a>
+      <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.formulater.app" target="_blank" rel="noopener">Download Now</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-shell" id="top" aria-labelledby="heroTitle">
+      <div class="hero-copy">
+        <p class="eyebrow reveal">For math and engineering students</p>
+        <h1 class="hero-title reveal" id="heroTitle">Every formula,<br>every note,<br><em>kept in one place.</em></h1>
+        <p class="hero-lead reveal">FormuLater brings formulas, notes, calculator key guides and beam diagrams together in one workspace, stored on your own device.</p>
+        <ul class="hero-facts reveal">
+          <li>No account needed</li>
+          <li>Stored on your device</li>
+          <li>Export as PDF or PNG</li>
+        </ul>
+      </div>
+
+      <div class="hero-art reveal" aria-label="FormuLater app screens">
+        <figure class="phone phone-main">
+          <img src="assets/screens/home.png" alt="FormuLater home screen with Play, Library, Solvers and Settings" width="541" height="1213">
+        </figure>
+        <figure class="phone phone-side">
+          <img src="assets/screens/flashcard.png" alt="A FormuLater flashcard that shows the quadratic formula" width="541" height="1213" loading="lazy">
+        </figure>
+        <div class="pin-card" aria-hidden="true">
+          <span class="pin-label">PINNED FORMULA</span>
+          <span class="pin-formula">F = m a</span>
+          <span class="pin-note">Newton's second law</span>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="features section-shell" id="features">
+      <div class="section-head reveal">
+        <div>
+          <p class="section-index">01 / The toolkit</p>
+          <h2>Study tools for<br><em>math and engineering.</em></h2>
+        </div>
+        <p class="section-aside">Formulas, notes, calculator guides and beam diagrams in one workspace.</p>
+      </div>
+
+      <ol class="toolkit-list">
+        <li class="reveal">
+          <span class="tool-num">01</span>
+          <div>
+            <h3>Formula Library</h3>
+            <p>Built-in formulas and your own, in categories and folders. Save them and share collections.</p>
+          </div>
+          <span class="tool-tag">Reference</span>
+        </li>
+        <li class="reveal">
+          <span class="tool-num">02</span>
+          <div>
+            <h3>Flashcards</h3>
+            <p>Flip formula cards and star the most-used ones for better focus.</p>
+          </div>
+          <span class="tool-tag">Recall</span>
+        </li>
+        <li class="reveal">
+          <span class="tool-num">03</span>
+          <div>
+            <h3>Calculator Key Guides</h3>
+            <p>Save techniques, instructions and key sequences.</p>
+          </div>
+          <span class="tool-tag">Reference</span>
+        </li>
+        <li class="reveal">
+          <span class="tool-num">04</span>
+          <div>
+            <h3>Notes</h3>
+            <p>Make your own notes to review later.</p>
+          </div>
+          <span class="tool-tag">Create</span>
+        </li>
+        <li class="reveal">
+          <span class="tool-num">05</span>
+          <div>
+            <h3>Beam Diagram Solver</h3>
+            <p>Shear force, bending moment, slope and deflection diagrams.</p>
+          </div>
+          <span class="tool-tag">Structures</span>
+        </li>
+        <li class="reveal">
+          <span class="tool-num">06</span>
+          <div>
+            <h3>Diagrams &amp; Beam Builder</h3>
+            <p>Draw shapes and custom beams.</p>
+          </div>
+          <span class="tool-tag">Draw</span>
+        </li>
+      </ol>
+
+      <ul class="feature-extra reveal">
+        <li>
+          <strong>Floating formula window</strong>
+          <span>Keep formula cards in a small window while you use other apps.</span>
+        </li>
+        <li>
+          <strong>Export &amp; share</strong>
+          <span>Export formulas and notes as PDF or PNG.</span>
+        </li>
+        <li>
+          <strong>Backup &amp; restore</strong>
+          <span>Save and restore your library as JSON files, wherever you choose.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="tour section-shell" id="tour" aria-labelledby="tourTitle">
+      <div class="section-head reveal">
+        <div>
+          <p class="section-index">02 / A walk through the app</p>
+          <h2 id="tourTitle">Inside the app,<br><em>one tool at a time.</em></h2>
+        </div>
+        <p class="section-aside">Discover the features in the app, from formulas and flashcards to notes and beam diagrams.</p>
+      </div>
+
+      <div class="tour-layout">
+        <div class="tour-stage" id="tourStage" data-face="left">
+          <div class="tour-phone" id="tourPhone" aria-hidden="true">
+            <div class="tour-screen">
+              <img class="tour-shot is-active" src="assets/screens/library-1.png" alt="" width="541" height="1213">
+              <img class="tour-shot" src="assets/screens/flashcard.png" alt="" width="541" height="1213" loading="lazy">
+              <img class="tour-shot" src="assets/screens/calculator-guide.png" alt="" width="541" height="1213" loading="lazy">
+              <img class="tour-shot" src="assets/screens/notes-builder.png" alt="" width="541" height="1213" loading="lazy">
+              <img class="tour-shot" src="assets/screens/beam-solver.png" alt="" width="541" height="1213" loading="lazy">
+              <img class="tour-shot" src="assets/screens/beam-builder.png" alt="" width="541" height="1213" loading="lazy">
+            </div>
+          </div>
+          <!-- Two notes share the stage: the one on the side the screen faces is shown. -->
+          <div class="tour-caption tour-caption--left is-active" id="tourCapLeft" data-side="left">
+            <div class="tour-cap-head">
+              <p class="tour-step-index" data-cap="index">01 / Reference</p>
+              <h3 data-cap="title">Formula Library</h3>
+            </div>
+            <p data-cap="body">Browse built-in formulas or create your own. Organize them into categories and folders, save them and share collections with classmates.</p>
+          </div>
+          <div class="tour-caption tour-caption--right" id="tourCapRight" data-side="right" aria-hidden="true">
+            <div class="tour-cap-head">
+              <p class="tour-step-index" data-cap="index"></p>
+              <h3 data-cap="title"></h3>
+            </div>
+            <p data-cap="body"></p>
+          </div>
+        </div>
+
+        <ol class="tour-steps" id="tourSteps">
+          <li class="tour-step is-active" data-name="Formula Library" data-tilt="-30" data-spin="-2">
+            <span class="tour-step-phone" aria-hidden="true"><img src="assets/screens/library-1.png" alt="" width="541" height="1213" loading="lazy"></span>
+            <p class="tour-step-index">01 / Reference</p>
+            <h3>Formula Library</h3>
+            <p>Browse built-in formulas or create your own. Organize them into categories and folders, save them and share collections with classmates.</p>
+          </li>
+          <li class="tour-step" data-name="Flashcards" data-tilt="27" data-spin="2.4">
+            <span class="tour-step-phone" aria-hidden="true"><img src="assets/screens/flashcard.png" alt="" width="541" height="1213" loading="lazy"></span>
+            <p class="tour-step-index">02 / Recall</p>
+            <h3>Flashcards</h3>
+            <p>Flip flashcards, test yourself and mark the ones you need to focus on and master.</p>
+          </li>
+          <li class="tour-step" data-name="Calculator Key Guides" data-tilt="-24" data-spin="-2.6">
+            <span class="tour-step-phone" aria-hidden="true"><img src="assets/screens/calculator-guide.png" alt="" width="541" height="1213" loading="lazy"></span>
+            <p class="tour-step-index">03 / Reference</p>
+            <h3>Calculator Key Guides</h3>
+            <p>Save calculator techniques, instructions and key sequences so you can look them up when you need them.</p>
+          </li>
+          <li class="tour-step" data-name="Notes" data-tilt="29" data-spin="2.2">
+            <span class="tour-step-phone" aria-hidden="true"><img src="assets/screens/notes-builder.png" alt="" width="541" height="1213" loading="lazy"></span>
+            <p class="tour-step-index">04 / Create</p>
+            <h3>Notes</h3>
+            <p>Create your own notes with simple drag and drop. Add headings, text, formulas, diagrams and key sequences.</p>
+          </li>
+          <li class="tour-step" data-name="Beam Diagram Solver" data-tilt="-22" data-spin="-1.8">
+            <span class="tour-step-phone" aria-hidden="true"><img src="assets/screens/beam-solver.png" alt="" width="541" height="1213" loading="lazy"></span>
+            <p class="tour-step-index">05 / Structures</p>
+            <h3>Beam Diagram Solver</h3>
+            <p>Generate shear force, bending moment, slope and deflection diagrams and see how loads and supports affect a beam.</p>
+          </li>
+          <li class="tour-step" data-name="Diagrams &amp; Beam Builder" data-tilt="26" data-spin="2.6">
+            <span class="tour-step-phone" aria-hidden="true"><img src="assets/screens/beam-builder.png" alt="" width="541" height="1213" loading="lazy"></span>
+            <p class="tour-step-index">06 / Draw</p>
+            <h3>Diagrams &amp; Beam Builder</h3>
+            <p>Draw geometric figures with labeled angles and build custom beam diagrams in your workspace.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="beam-section section-shell" id="beam">
+      <div class="section-head reveal">
+        <div>
+          <p class="section-index">03 / Beam diagrams</p>
+          <h2>See how a beam<br><em>responds to its load.</em></h2>
+        </div>
+        <p class="section-aside">Slide the probe along the beam to read shear, moment, slope and deflection at any point. The beam and load are fixed in this demo.</p>
+      </div>
+
+      <div class="beam-lab reveal">
+        <div class="beam-lab-head">
+          <div>
+            <p class="beam-kicker">Diagrams</p>
+            <h3>Simply supported beam, 6 m</h3>
+          </div>
+          <span class="beam-badge"><i aria-hidden="true"></i> Fixed beam and load</span>
+        </div>
+
+        <div class="beam-scene">
+          <svg viewBox="0 0 720 214" role="img" aria-label="A 6 metre simply supported beam with one 12 kilonewton point load at midspan. A marker shows the probe position.">
+            <line class="beam-ground" x1="56" y1="120" x2="664" y2="120"></line>
+            <rect class="beam-bar" x="90" y="80" width="540" height="14" rx="5"></rect>
+            <path class="beam-support" d="M90 94 72 120h36z"></path>
+            <path class="beam-support" d="M630 94 612 120h36z"></path>
+            <circle class="beam-roller" cx="620" cy="124" r="4"></circle>
+            <circle class="beam-roller" cx="640" cy="124" r="4"></circle>
+            <line class="beam-load" x1="360" y1="28" x2="360" y2="70"></line>
+            <polygon class="beam-arrow-head" points="351,68 369,68 360,80"></polygon>
+            <text class="beam-load-text" x="360" y="18" text-anchor="middle">P = 12 kN</text>
+            <line class="beam-dash" x1="360" y1="94" x2="360" y2="120"></line>
+            <text class="beam-label" x="80" y="140">A</text>
+            <text class="beam-label" x="632" y="140">B</text>
+            <path class="beam-dim" d="M90 152v8m540-8v8M90 156h540"></path>
+            <text class="beam-dim-text" x="360" y="180" text-anchor="middle">L = 6 m</text>
+            <path class="beam-dim beam-dim-small" d="M90 196h540M360 190v12"></path>
+            <text class="beam-dim-text beam-dim-text-small" x="225" y="211" text-anchor="middle">3 m</text>
+            <text class="beam-dim-text beam-dim-text-small" x="495" y="211" text-anchor="middle">3 m</text>
+            <g class="beam-cursor" id="beamCursor" transform="translate(360 0)">
+              <line x1="0" y1="52" x2="0" y2="130"></line>
+              <circle cx="0" cy="87" r="6"></circle>
+              <path d="M-6 50h12l-6 9z"></path>
+            </g>
+          </svg>
+        </div>
+
+        <div class="beam-figures">
+          <div class="figure">
+            <span class="figure-label">Reaction at A</span>
+            <strong>6 <small>kN</small></strong>
+          </div>
+          <div class="figure">
+            <span class="figure-label">Reaction at B</span>
+            <strong>6 <small>kN</small></strong>
+          </div>
+          <div class="figure">
+            <span class="figure-label">Stiffness EI</span>
+            <strong>16 000 <small>kN·m²</small></strong>
+          </div>
+        </div>
+
+        <div class="chart-grid" id="chartGrid">
+          <figure class="chart-card" data-q="shear">
+            <figcaption>
+              <span class="chart-title"><b class="q-dot" aria-hidden="true"></b>Shear <i>kN</i></span>
+              <span class="chart-peak">Peak 6 at 0 m</span>
+            </figcaption>
+            <svg class="chart" viewBox="0 0 320 150" role="img" aria-label="Shear force diagram. Drag across it to move the probe.">
+              <line class="chart-zero" x1="24" y1="72" x2="300" y2="72"></line>
+              <line class="chart-axis" x1="24" y1="18" x2="24" y2="126"></line>
+              <text class="chart-tick" x="12" y="37" text-anchor="middle">+</text>
+              <text class="chart-tick" x="12" y="76" text-anchor="middle">0</text>
+              <text class="chart-tick" x="12" y="119" text-anchor="middle">−</text>
+              <text class="chart-end" x="24" y="146">0 m</text>
+              <text class="chart-end" x="300" y="146" text-anchor="end">6 m</text>
+              <g class="plot-cursor">
+                <line class="cursor-line" y1="14" y2="130"></line>
+                <circle class="cursor-dot" r="4.4"></circle>
+                <text class="cursor-value"></text>
+              </g>
+            </svg>
+          </figure>
+
+          <figure class="chart-card" data-q="moment">
+            <figcaption>
+              <span class="chart-title"><b class="q-dot" aria-hidden="true"></b>Moment <i>kN·m</i></span>
+              <span class="chart-peak">Peak 18 at 3 m</span>
+            </figcaption>
+            <svg class="chart" viewBox="0 0 320 150" role="img" aria-label="Bending moment diagram. Drag across it to move the probe.">
+              <line class="chart-zero" x1="24" y1="72" x2="300" y2="72"></line>
+              <line class="chart-axis" x1="24" y1="18" x2="24" y2="126"></line>
+              <text class="chart-tick" x="12" y="37" text-anchor="middle">+</text>
+              <text class="chart-tick" x="12" y="76" text-anchor="middle">0</text>
+              <text class="chart-tick" x="12" y="119" text-anchor="middle">−</text>
+              <text class="chart-end" x="24" y="146">0 m</text>
+              <text class="chart-end" x="300" y="146" text-anchor="end">6 m</text>
+              <g class="plot-cursor">
+                <line class="cursor-line" y1="14" y2="130"></line>
+                <circle class="cursor-dot" r="4.4"></circle>
+                <text class="cursor-value"></text>
+              </g>
+            </svg>
+          </figure>
+
+          <figure class="chart-card" data-q="slope">
+            <figcaption>
+              <span class="chart-title"><b class="q-dot" aria-hidden="true"></b>Slope <i>rad</i></span>
+              <span class="chart-peak">Peak −0.0016875 at 0 m</span>
+            </figcaption>
+            <svg class="chart" viewBox="0 0 320 150" role="img" aria-label="Slope diagram. Drag across it to move the probe.">
+              <line class="chart-zero" x1="24" y1="72" x2="300" y2="72"></line>
+              <line class="chart-axis" x1="24" y1="18" x2="24" y2="126"></line>
+              <text class="chart-tick" x="12" y="37" text-anchor="middle">+</text>
+              <text class="chart-tick" x="12" y="76" text-anchor="middle">0</text>
+              <text class="chart-tick" x="12" y="119" text-anchor="middle">−</text>
+              <text class="chart-end" x="24" y="146">0 m</text>
+              <text class="chart-end" x="300" y="146" text-anchor="end">6 m</text>
+              <g class="plot-cursor">
+                <line class="cursor-line" y1="14" y2="130"></line>
+                <circle class="cursor-dot" r="4.4"></circle>
+                <text class="cursor-value"></text>
+              </g>
+            </svg>
+          </figure>
+
+          <figure class="chart-card" data-q="defl">
+            <figcaption>
+              <span class="chart-title"><b class="q-dot" aria-hidden="true"></b>Deflection <i>mm</i></span>
+              <span class="chart-peak">Peak 3.375 at 3 m</span>
+            </figcaption>
+            <svg class="chart" viewBox="0 0 320 150" role="img" aria-label="Deflection diagram. Drag across it to move the probe.">
+              <line class="chart-zero" x1="24" y1="72" x2="300" y2="72"></line>
+              <line class="chart-axis" x1="24" y1="18" x2="24" y2="126"></line>
+              <text class="chart-tick" x="12" y="76" text-anchor="middle">0</text>
+              <text class="chart-tick" x="12" y="119" text-anchor="middle">↓</text>
+              <text class="chart-end" x="24" y="146">0 m</text>
+              <text class="chart-end" x="300" y="146" text-anchor="end">6 m</text>
+              <g class="plot-cursor">
+                <line class="cursor-line" y1="14" y2="130"></line>
+                <circle class="cursor-dot" r="4.4"></circle>
+                <text class="cursor-value"></text>
+              </g>
+            </svg>
+          </figure>
+        </div>
+
+        <div class="probe" role="group" aria-label="Probe position">
+          <div class="probe-scale">
+            <label for="probeSlider">Probe position</label>
+            <input class="slider" id="probeSlider" type="range" min="0" max="1000" step="1" value="500" aria-describedby="probeReadout">
+          </div>
+          <div class="probe-readout" id="probeReadout"></div>
+          <div class="probe-sides" id="probeSides" role="group" aria-label="Side of the cut" hidden>
+            <button class="btn btn-quiet" type="button" data-side="left">Just left</button>
+            <button class="btn btn-quiet" type="button" data-side="right">Just right</button>
+            <p>The shear diagram jumps here. Choose which side to read.</p>
+          </div>
+        </div>
+
+        <div class="span-values">
+          <div class="span-values-head">
+            <h4>Key stations</h4>
+            <p>Tap a position to probe it. EI = 16 000 kN·m², held constant.</p>
+          </div>
+          <div class="span-table-wrap">
+            <table class="span-table">
+              <thead>
+                <tr>
+                  <th scope="col">Position</th>
+                  <th scope="col">Shear (kN)</th>
+                  <th scope="col">Moment (kN·m)</th>
+                  <th scope="col">Slope (rad)</th>
+                  <th scope="col">Deflection (mm)</th>
+                </tr>
+              </thead>
+              <tbody id="stationRows"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="flash-section section-shell" id="flashcards">
+      <div class="section-head reveal">
+        <div>
+          <p class="section-index">04 / Flashcards</p>
+          <h2>Flip it. Star it.<br><em>Master it.</em></h2>
+        </div>
+        <p class="section-aside">Try the flashcards the way they work in the app: tap to flip, swipe to move on and star the ones to master.</p>
+      </div>
+
+      <div class="flash-layout reveal">
+        <div class="flash-stage">
+          <p class="flash-topic" id="flashTopic">Algebra</p>
+          <div class="scene" id="flashScene">
+            <div class="drg" id="flashDrag">
+              <div class="card" id="flashCard" tabindex="0" role="button" aria-label="Flashcard. Tap to flip, swipe or use the arrow keys for the next one.">
+                <div class="face face-front">
+                  <button class="card-star stb" type="button" data-star aria-label="Star this card" aria-pressed="false"></button>
+                  <span class="name" id="cardName">Quadratic formula</span>
+                  <span class="hint" id="flipHint">Tap to flip · swipe for next</span>
+                </div>
+                <div class="face back-f">
+                  <button class="card-star stb" type="button" data-star aria-label="Star this card" aria-pressed="false"></button>
+                  <div class="card-formula fxw" id="cardFormula"></div>
+                  <div class="where" id="cardWhere"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="flash-count" id="flashCount">1 / 5</p>
+        </div>
+
+        <div class="flash-panel">
+          <p class="flash-kicker">In the app</p>
+          <ul class="flash-points">
+            <li>Tap a card to flip it and check the formula.</li>
+            <li>Swipe left or right to move through the deck.</li>
+            <li>Star the cards you want to master and focus on.</li>
+            <li>Switch to quiz mode and take a quiz after a set of cards.</li>
+          </ul>
+          <p class="flash-tip">Demo deck: <b>Algebra</b>, <b>Geometry</b>, <b>Mechanics</b> and <b>Structures</b>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery section-shell" aria-labelledby="galleryTitle">
+      <div class="section-head reveal">
+        <div>
+          <p class="section-index">05 / Inside the app</p>
+          <h2 id="galleryTitle">A look at<br><em>the real screens.</em></h2>
+        </div>
+        <p class="section-aside">Screens from the app: library, builders, memorization and export.</p>
+      </div>
+
+      <ul class="gallery-rail reveal">
+        <li>
+          <figure>
+            <img src="assets/screens/library.png" alt="Library screen with categories and cards" width="541" height="1213" loading="lazy">
+            <figcaption>Library</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="assets/screens/formula-builder.png" alt="Formula builder screen" width="541" height="1213" loading="lazy">
+            <figcaption>Formula builder</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="assets/screens/notes-builder.png" alt="Notes builder screen" width="541" height="1213" loading="lazy">
+            <figcaption>Notes builder</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="assets/screens/shape-builder.png" alt="Shape builder screen" width="541" height="1213" loading="lazy">
+            <figcaption>Shape builder</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="assets/screens/memorization.png" alt="Memorization screen with tiles" width="541" height="1213" loading="lazy">
+            <figcaption>Memorization</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="assets/screens/export-1.png" alt="Export screen with a finished document" width="788" height="2048" loading="lazy">
+            <figcaption>Export</figcaption>
+          </figure>
+        </li>
+      </ul>
+    </section>
+
+    <section class="library-section section-shell" id="library">
+      <div class="library-card reveal">
+        <div class="library-copy">
+          <p class="section-index">06 / Your materials</p>
+          <h2>Your materials.<br><em>Your device.</em></h2>
+          <p>No account or cloud subscription is required. Your study library is stored locally on your device, so you control your own materials.</p>
+          <ul class="library-points">
+            <li>No account or cloud subscription</li>
+            <li>Library stored on your device</li>
+            <li>Back up and restore with JSON files</li>
+          </ul>
+          <a class="btn btn-primary library-download" href="https://play.google.com/store/apps/details?id=com.formulater.app" target="_blank" rel="noopener">Download Now</a>
+        </div>
+        <figure class="library-shot">
+          <img src="assets/screens/library-1.png" alt="Formula library with saved formulas" width="541" height="1213" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer section-shell">
+    <div class="footer-about">
+      <a class="brand footer-brand" href="#top">
+        <img class="brand-icon" src="assets/icon-192.png" alt="" width="36" height="36">
+        <span class="brand-name">FormuLater</span>
+      </a>
+      <p>A study and reference app for math and engineering students.</p>
+    </div>
+    <div class="footer-contact">
+      <h4>Contact Info</h4>
+      <p>Questions, feedback or need help? Email:</p>
+      <a href="mailto:formulater.support@gmail.com">formulater.support@gmail.com</a>
+    </div>
+    <nav class="footer-links" aria-label="Footer">
+      <h4>Legal</h4>
+      <a href="https://mken4750-hash.github.io/formulater-privacy/" target="_blank" rel="noopener">Privacy Policy</a>
+    </nav>
+    <span class="footer-copy">© <span id="year">2026</span> FormuLater</span>
+  </footer>
+</body>
+</html>
